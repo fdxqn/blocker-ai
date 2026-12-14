@@ -38,11 +38,12 @@ android {
         val gitCommitCount = providers.exec {
             commandLine("git", "rev-list", "--count", "HEAD")
         }.standardOutput.asText.get().trim()
-        // A shallow local clone counts far fewer commits than CI (28 vs 6982), which would make
-        // a locally built APK uninstallable as an upgrade. CI keeps counting from git.
+        // 换到独立仓库后提交数归零，不能再用提交数当 versionCode，否则新包装不上旧包。
+        // 以已发布到 6994 为基准，之后按现有提交数递增。
+        val versionBase = 6993
         val versionOverride = (project.findProperty("blockerVersionCode") as? String)?.toIntOrNull()
-        versionCode = versionOverride ?: gitCommitCount.toIntOrNull() ?: 1
-        // 自定义版本号：上游的 2.0.<提交数> 后面接本次发布的构建号 261202
+        versionCode = versionOverride ?: (versionBase + (gitCommitCount.toIntOrNull() ?: 1))
+        // 自定义版本号：2.0.<versionCode> 后面接本次发布的构建号 261202
         versionName = "2.0.$versionCode-261202"
 
         // Custom test runner to set up Hilt dependency graph
