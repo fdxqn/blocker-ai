@@ -1,0 +1,19 @@
+<full-backup-content>
+    <exclude domain="database" path="installed_app" />
+    <exclude domain="database" path="installed_app-shm" />
+    <exclude domain="database" path="installed_app-wal" />
+    <exclude domain="database" path="installed_app-journal" />
+    <exclude domain="file" path="datastore/app_properties.pb" />
+    <exclude domain="file" path="datastore/app_properties.pb.tmp" />
+    <exclude domain="database" path="wake_history" />
+    <exclude domain="database" path="wake_history-shm" />
+    <exclude domain="database" path="wake_history-wal" />
+    <exclude domain="database" path="wake_history-journal" />
+    <exclude domain="database" path="operation_history" />
+    <exclude domain="database" path="operation_history-shm" />
+    <exclude domain="database" path="operation_history-wal" />
+    <exclude domain="database" path="operation_history-journal" />
+    <exclude domain="sharedpref" path="wake_protection.xml" />
+    <exclude domain="sharedpref" path="wake_stats_owner.xml" />
+    <exclude domain="sharedpref" path="wake_reviewed_sdk.xml" />
+</full-backup-content>

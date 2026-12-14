@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_appdetail_api_minimum_sdk_version">Versão mínima do SDK</string>
+    <string name="feature_appdetail_api_target_sdk_version">Versão-alvo do SDK</string>
+    <string name="feature_appdetail_api_block_all_of_this_page">Bloquear toda a página</string>
+    <string name="feature_appdetail_api_enable_all_of_this_page">Permitir toda esta página</string>
+    <string name="feature_appdetail_api_save">Salvar</string>
+    <string name="feature_appdetail_api_search_components">Pesquisar componentes</string>
+    <string name="feature_appdetail_api_select_mutiple">Selecionar vários</string>
+    <plurals name="feature_appdetail_api_selected_component_count">
+        <item quantity="one">%1$d componente selecionado</item>
+        <item quantity="many">%1$d componentes selecionados</item>
+        <item quantity="other">%1$d componentes selecionados</item>
+    </plurals>
+    <string name="feature_appdetail_api_share_your_rules">Compartilhe suas regras</string>
+    <string name="feature_appdetail_api_rules_sharing_title">Regras compartilhadas: %1$s</string>
+    <string name="feature_appdetail_api_provide_additional_details">(Por favor, forneça detalhes adicionais para suas regras.)
+\n</string>
+    <string name="feature_appdetail_api_cannot_launch_this_app">Não é possível iniciar este aplicativo</string>
+    <string name="feature_appdetail_api_blocker_rules">Bloquear regras</string>
+    <string name="feature_appdetail_api_export_rules">Exportar Regras</string>
+    <string name="feature_appdetail_api_import_rules">Importar Regras</string>
+    <string name="feature_appdetail_api_ifw_rules">Regras IFW</string>
+    <string name="feature_appdetail_api_export_ifw_rules">Exportar Regras IFW</string>
+    <string name="feature_appdetail_api_import_ifw_rules">Importar Regras IFW</string>
+    <string name="feature_appdetail_api_reset_ifw">Resetar IFW</string>
+    <string name="feature_appdetail_api_last_update_time">Última atualização</string>
+    <string name="feature_appdetail_api_data_dir">Diretório de dados</string>
+    <string name="feature_appdetail_api_blocking_effect">Efeito do bloqueio</string>
+    <string name="feature_appdetail_api_recommended_blocking">Recomenda-se bloquear</string>
+    <string name="feature_appdetail_api_belonging_sdk">SDK pertencente</string>
+    <string name="feature_appdetail_api_share_all_rules">Compartilhe todas as regras</string>
+    <string name="feature_appdetail_api_share_rules_of_this_app">\"Compartilhar regras deste aplicativo\"</string>
+    <string name="feature_appdetail_api_cannot_share_rule_report_issue">Não foi possível compartilhar as regras, por favor, reporte o problema para nós.</string>
+    <string name="feature_appdetail_api_cannot_share_rule_no_apps_found">Não é possível compartilhar regras, nenhum aplicativo compartilhável encontrado.</string>
+    <string name="feature_appdetail_api_all_rules">Todas as regras</string>
+    <string name="feature_appdetail_api_app_info">Informações do App</string>
+    <string name="feature_appdetail_api_app_info_with_libchecker_summary">Use LibChecker para ver detalhes do app</string>
+    <string name="feature_appdetail_api_sort_by">Ordenar por</string>
+    <string name="feature_appdetail_api_package_name">Nome do pacote</string>
+    <string name="feature_appdetail_api_component_name">Nome do componente</string>
+    <string name="feature_appdetail_api_order">Ordenar</string>
+    <string name="feature_appdetail_api_sort_options">Opções de classificação</string>
+    <string name="feature_appdetail_api_descending">Decrescente</string>
+    <string name="feature_appdetail_api_priority">Prioridade</string>
+    <string name="feature_appdetail_api_disabled_first">Desabilitado primeiro</string>
+    <string name="feature_appdetail_api_enabled_first">Habilitado primeiro</string>
+    <string name="feature_appdetail_api_none">Nenhum</string>
+    <string name="feature_appdetail_api_ascending">Crescente</string>
+    <string name="feature_appdetail_api_refresh_failed">Não foi possível atualizar os componentes. O último estado salvo é exibido.</string>
+    <string name="feature_appdetail_api_not_installed">Este app não está instalado para este usuário.</string>
+    <string name="feature_appdetail_api_read_user_not_reachable">Não é possível ler os apps deste usuário. Conceda acesso root ou Shizuku.</string>
+    <string name="feature_appdetail_api_read_manifest_unreadable">Não foi possível ler a lista de componentes do app.</string>
+    <string name="feature_appdetail_api_read_no_answer">O serviço do sistema não respondeu. Tente novamente.</string>
+    <string name="feature_appdetail_api_read_rules_unreadable">O arquivo de regras do Intent Firewall do app não pode ser lido. Ele pode estar danificado.</string>
+    <string name="feature_appdetail_api_access_not_checked">O Blocker não pôde verificar seu acesso root ou Shizuku e não pode ler este app. Conceda acesso para tentar novamente.</string>
+    <string name="feature_appdetail_api_profile_personal">Perfil pessoal</string>
+    <string name="feature_appdetail_api_profile_work">Perfil de trabalho</string>
+    <string name="feature_appdetail_api_profile_user">Usuário %1$d</string>
+</resources>

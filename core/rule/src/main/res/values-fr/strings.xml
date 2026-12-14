@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="core_rule_backing_up_apps_please_wait">Sauvegarde des règles de l\'application, veuillez patienter…</string>
+    <string name="core_rule_update_rules_notification">Notification des règles de mise à jour</string>
+    <string name="core_rule_import_ifw_please_wait">Importation des règles IFW, veuillez patienter…</string>
+    <string name="core_rule_backing_up_ifw_please_wait">Sauvegarde des règles IFW, veuillez patienter…</string>
+    <string name="core_rule_processing_progress_indicator">Indicateur de progression du traitement</string>
+    <string name="core_rule_reset_ifw_please_wait">Réinitialisation d\'IFW, veuillez patienter…</string>
+    <string name="core_rule_reset_pm_please_wait">Rétablissement des composants à l\'état par défaut, veuillez patienter…</string>
+    <string name="core_rule_error_msg_missing_root_permission">Autorisation root manquante, veuillez accorder l\'autorisation à Blocker.</string>
+    <string name="core_rule_processing_please_wait">Traitement en cours, veuillez patienter…</string>
+    <string name="core_rule_task_cancelled">Tâche annulée</string>
+    <string name="core_rule_import_app_rules_please_wait">Importation des règles de l\'application, veuillez patienter…</string>
+    <string name="core_rule_cancel">Annuler</string>
+    <string name="core_rule_copying_rules_to_internal_storage">Copie des règles vers le stockage interne…</string>
+    <string name="core_rule_error_msg_unexpected_exception">Exception inattendue, veuillez la signaler au développeur.</string>
+    <string name="core_rule_error_msg_legacy_pm_records_unreadable">Blocker n\'a pas pu lire la liste des composants qu\'il avait désactivés avant la mise à jour. Aucun composant n\'a été modifié.</string>
+    <string name="core_rule_error_msg_folder_not_defined">Le dossier de sauvegarde n\'est pas défini, veuillez accéder aux paramètres pour en attribuer un.</string>
+    <string name="core_rule_import_mat_rule_please_wait">Importation des règles MAT, veuillez patienter…</string>
+    <plurals name="core_rule_result_changed">
+        <item quantity="one">Terminé. %1$d élément modifié.</item>
+        <item quantity="other">Terminé. %1$d éléments modifiés.</item>
+    </plurals>
+    <plurals name="core_rule_result_skipped">
+        <item quantity="one">\u0020%1$d ignoré.</item>
+        <item quantity="other">\u0020%1$d ignorés.</item>
+    </plurals>
+    <plurals name="core_rule_result_failed">
+        <item quantity="one">\u0020%1$d en échec.</item>
+        <item quantity="other">\u0020%1$d en échec.</item>
+    </plurals>
+    <string name="core_rule_result_firewall_unavailable">\u0020Les règles Intent Firewall n\'ont pas pu être lues et n\'ont pas été incluses.</string>
+    <string name="core_rule_error_msg_folder_unreachable">Impossible d\'accéder au dossier de sauvegarde. Choisissez-le de nouveau dans les paramètres.</string>
+    <string name="core_rule_error_msg_mat_file_unreadable">Impossible de lire le fichier sélectionné. Choisissez-le de nouveau.</string>
+</resources>

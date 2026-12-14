@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright 2025 Blocker
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+--><resources>
+    <string name="feature_appdetail_api_cannot_launch_this_app">無法啟動這個應用</string>
+    <string name="feature_appdetail_api_blocker_rules">Blocker規則</string>
+    <string name="feature_appdetail_api_export_rules">導出規則</string>
+    <string name="feature_appdetail_api_ifw_rules">IFW規則</string>
+    <string name="feature_appdetail_api_export_ifw_rules">匯出IFW規則</string>
+    <string name="feature_appdetail_api_import_ifw_rules">匯入IFW規則</string>
+    <string name="feature_appdetail_api_reset_ifw">重置IFW</string>
+    <string name="feature_appdetail_api_target_sdk_version">目標SDK版本</string>
+    <string name="feature_appdetail_api_minimum_sdk_version">最低SDK版本</string>
+    <string name="feature_appdetail_api_last_update_time">最後更新時間</string>
+    <string name="feature_appdetail_api_data_dir">數據目錄</string>
+    <string name="feature_appdetail_api_block_all_of_this_page">阻止本頁所有組件</string>
+    <string name="feature_appdetail_api_enable_all_of_this_page">啟用本頁所有組件</string>
+    <string name="feature_appdetail_api_blocking_effect">阻止效果</string>
+    <string name="feature_appdetail_api_recommended_blocking">推薦阻止</string>
+    <string name="feature_appdetail_api_belonging_sdk">歸屬SDK</string>
+    <string name="feature_appdetail_api_save">保存</string>
+    <string name="feature_appdetail_api_search_components">搜索組件</string>
+    <string name="feature_appdetail_api_select_mutiple">選擇多項</string>
+    <plurals name="feature_appdetail_api_selected_component_count">
+        <item quantity="other">已選擇%1$d個組件</item>
+    </plurals>
+    <string name="feature_appdetail_api_share_your_rules">分享你的規則</string>
+    <string name="feature_appdetail_api_share_all_rules">共享所有規則</string>
+    <string name="feature_appdetail_api_share_rules_of_this_app">分享此應用的規則</string>
+    <string name="feature_appdetail_api_cannot_share_rule_report_issue">無法共享規則，請向我們報告問題。</string>
+    <string name="feature_appdetail_api_cannot_share_rule_no_apps_found">無法共享規則，找不到可共享的應用程序。</string>
+    <string name="feature_appdetail_api_rules_sharing_title">規則分享：%1$s</string>
+    <string name="feature_appdetail_api_provide_additional_details">(請提供關於您的規則的詳細描述。)\n</string>
+    <string name="feature_appdetail_api_all_rules">所有規則</string>
+    <string name="feature_appdetail_api_import_rules">導入規則</string>
+    <string name="feature_appdetail_api_app_info">應用詳情</string>
+    <string name="feature_appdetail_api_app_info_with_libchecker_summary">使用LibChecker查看應用程序詳細信息</string>
+    <string name="feature_appdetail_api_sort_options">排序選項</string>
+    <string name="feature_appdetail_api_sort_by">排序方式</string>
+    <string name="feature_appdetail_api_package_name">包名</string>
+    <string name="feature_appdetail_api_component_name">組件名</string>
+    <string name="feature_appdetail_api_order">順序</string>
+    <string name="feature_appdetail_api_ascending">升序</string>
+    <string name="feature_appdetail_api_descending">降序</string>
+    <string name="feature_appdetail_api_priority">優先級</string>
+    <string name="feature_appdetail_api_disabled_first">禁用組件優先</string>
+    <string name="feature_appdetail_api_enabled_first">啟用組件優先</string>
+    <string name="feature_appdetail_api_none">無</string>
+    <string name="feature_appdetail_api_refresh_failed">無法重新整理元件。目前顯示上次儲存的狀態。</string>
+    <string name="feature_appdetail_api_not_installed">該使用者未安裝此應用程式。</string>
+    <string name="feature_appdetail_api_read_user_not_reachable">無法讀取該使用者的應用程式。請授予 Root 或 Shizuku 權限。</string>
+    <string name="feature_appdetail_api_read_manifest_unreadable">無法讀取該應用程式的元件清單。</string>
+    <string name="feature_appdetail_api_read_no_answer">系統服務未回應。請重試。</string>
+    <string name="feature_appdetail_api_read_rules_unreadable">無法讀取該應用程式的 Intent Firewall 規則檔案。該檔案可能已損壞。</string>
+    <string name="feature_appdetail_api_access_not_checked">Blocker 無法驗證其 Root 或 Shizuku 權限，因此無法讀取此應用程式。請授予權限後重試。</string>
+    <string name="feature_appdetail_api_profile_personal">個人設定檔</string>
+    <string name="feature_appdetail_api_profile_work">工作設定檔</string>
+    <string name="feature_appdetail_api_profile_user">使用者 %1$d</string>
+    <string name="feature_appdetail_api_ai_advice">智慧建議</string>
+    <string name="feature_appdetail_api_ai_advice_summary">已識別 %1$d 組第三方 SDK，%2$d 個元件仍在啟用</string>
+    <string name="feature_appdetail_api_ai_advice_empty">暫未識別到第三方 SDK。請先授予權限並重新整理元件列表；部分應用確實不含已知 SDK。</string>
+</resources>

@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_wake_api_title">Activité en arrière-plan</string>
+    <string name="feature_wake_api_app_detail_summary">Voir quelles applications lancent cette application et comment elle continue de fonctionner</string>
+    <plurals name="feature_wake_api_keep_alive_apps">
+        <item quantity="one">%d application reste active</item>
+        <item quantity="many">%d applications restent actives</item>
+        <item quantity="other">%d applications restent actives</item>
+    </plurals>
+    <plurals name="feature_wake_api_more_need_attention">
+        <item quantity="one">%d autre application nécessite une attention</item>
+        <item quantity="many">%d autres applications nécessitent une attention</item>
+        <item quantity="other">%d autres applications nécessitent une attention</item>
+    </plurals>
+    <string name="feature_wake_api_all_managed">Le système gère toutes les applications</string>
+    <string name="feature_wake_api_none_found">Aucun maintien en activité détecté</string>
+    <string name="feature_wake_api_section_keep_alive">Restent actives</string>
+    <string name="feature_wake_api_section_attention">Nécessitent une attention</string>
+    <plurals name="feature_wake_api_times">
+        <item quantity="one">%d fois</item>
+        <item quantity="many">%d fois</item>
+        <item quantity="other">%d fois</item>
+    </plurals>
+    <plurals name="feature_wake_api_reason_restarted">
+        <item quantity="one">A redémarré %d fois après sa fermeture</item>
+        <item quantity="many">A redémarré %d fois après sa fermeture</item>
+        <item quantity="other">A redémarré %d fois après sa fermeture</item>
+    </plurals>
+    <plurals name="feature_wake_api_reason_started_others">
+        <item quantity="one">A lancé %d autre application</item>
+        <item quantity="many">A lancé %d autres applications</item>
+        <item quantity="other">A lancé %d autres applications</item>
+    </plurals>
+    <plurals name="feature_wake_api_reason_started_by_others">
+        <item quantity="one">Lancée %2$s par %1$d application</item>
+        <item quantity="many">Lancée %2$s par %1$d applications</item>
+        <item quantity="other">Lancée %2$s par %1$d applications</item>
+    </plurals>
+    <string name="feature_wake_api_reason_screen_off">A fonctionné pendant %s avec l’écran éteint</string>
+    <string name="feature_wake_api_reason_boot">Se lance au démarrage</string>
+    <plurals name="feature_wake_api_reason_system_broadcast">
+        <item quantity="one">Lancée %d fois par un signal système</item>
+        <item quantity="many">Lancée %d fois par des signaux système</item>
+        <item quantity="other">Lancée %d fois par des signaux système</item>
+    </plurals>
+    <plurals name="feature_wake_api_reason_timed">
+        <item quantity="one">Réactivée %d fois par un minuteur</item>
+        <item quantity="many">Réactivée %d fois par un minuteur</item>
+        <item quantity="other">Réactivée %d fois par un minuteur</item>
+    </plurals>
+    <plurals name="feature_wake_api_reason_background">
+        <item quantity="one">Lancée %d fois en arrière-plan</item>
+        <item quantity="many">Lancée %d fois en arrière-plan</item>
+        <item quantity="other">Lancée %d fois en arrière-plan</item>
+    </plurals>
+    <plurals name="feature_wake_api_automatic_blocks">
+        <item quantity="one">%d méthode connue de maintien en activité bloquée automatiquement</item>
+        <item quantity="many">%d méthodes connues de maintien en activité bloquées automatiquement</item>
+        <item quantity="other">%d méthodes connues de maintien en activité bloquées automatiquement</item>
+    </plurals>
+    <plurals name="feature_wake_api_other_apps">
+        <item quantity="one">Aucune activité inhabituelle dans l’autre application (%d)</item>
+        <item quantity="many">Aucune activité inhabituelle dans les %d autres applications</item>
+        <item quantity="other">Aucune activité inhabituelle dans les %d autres applications</item>
+    </plurals>
+    <string name="feature_wake_api_check_now">Vérifier maintenant</string>
+    <string name="feature_wake_api_checking">Vérification en cours</string>
+    <string name="feature_wake_api_needs_access">Un accès root ou Shizuku est requis</string>
+    <string name="feature_wake_api_owner_only">L’activité en arrière-plan est réservée au profil propriétaire</string>
+    <string name="feature_wake_api_update_shizuku">Installez la version 13 de Shizuku ou une version ultérieure</string>
+    <string name="feature_wake_api_collecting_title">Lecture des journaux d’activité en arrière-plan</string>
+    <string name="feature_wake_api_collecting_body">Les premiers résultats s’affichent après environ 30 minutes.</string>
+    <string name="feature_wake_api_looks_for">Blocker recherche</string>
+    <string name="feature_wake_api_looks_for_restart">Les applications qui redémarrent après leur fermeture</string>
+    <string name="feature_wake_api_looks_for_each_other">Les applications qui se lancent mutuellement</string>
+    <string name="feature_wake_api_looks_for_screen_off">Les applications qui restent actives avec l’écran éteint</string>
+    <string name="feature_wake_api_status_keep_alive">Se maintient en cours d’exécution</string>
+    <string name="feature_wake_api_status_attention">Nécessite une attention particulière</string>
+    <string name="feature_wake_api_status_all_blocked">Toutes les méthodes de maintien en cours d’exécution sont bloquées</string>
+    <plurals name="feature_wake_api_background_starts">
+        <item quantity="one">Lancée %d fois en arrière-plan au cours des 7 derniers jours</item>
+        <item quantity="many">Lancée %d fois en arrière-plan au cours des 7 derniers jours</item>
+        <item quantity="other">Lancée %d fois en arrière-plan au cours des 7 derniers jours</item>
+    </plurals>
+    <plurals name="feature_wake_api_chain_apps">
+        <item quantity="one">%d application</item>
+        <item quantity="many">%d applications</item>
+        <item quantity="other">%d applications</item>
+    </plurals>
+    <plurals name="feature_wake_api_chain_more">
+        <item quantity="one">%d application de plus</item>
+        <item quantity="many">%d applications de plus</item>
+        <item quantity="other">%d applications de plus</item>
+    </plurals>
+    <plurals name="feature_wake_api_chain_inbound">
+        <item quantity="one">%1$d application lance %2$s</item>
+        <item quantity="many">%1$d applications lancent %2$s</item>
+        <item quantity="other">%1$d applications lancent %2$s</item>
+    </plurals>
+    <plurals name="feature_wake_api_chain_outbound">
+        <item quantity="one">%2$s lance %1$d application</item>
+        <item quantity="many">%2$s lance %1$d applications</item>
+        <item quantity="other">%2$s lance %1$d applications</item>
+    </plurals>
+    <string name="feature_wake_api_list_pair">%1$s, %2$s</string>
+    <string name="feature_wake_api_view_app">Voir %s</string>
+    <string name="feature_wake_api_section_relations">Relations de lancement</string>
+    <string name="feature_wake_api_section_methods">Méthodes de maintien en cours d’exécution</string>
+    <string name="feature_wake_api_relation_mutual">Se lance mutuellement avec %s</string>
+    <string name="feature_wake_api_relation_inbound">Lancée par %s</string>
+    <string name="feature_wake_api_relation_outbound">Lance %s</string>
+    <string name="feature_wake_api_method_restart">Redémarre après sa fermeture</string>
+    <string name="feature_wake_api_method_self_start">Ses processus se lancent mutuellement</string>
+    <string name="feature_wake_api_method_system_event">Se lance à la réception d’une diffusion système</string>
+    <string name="feature_wake_api_method_timed">Se réveille à intervalles programmés</string>
+    <string name="feature_wake_api_method_screen_off">Reste active lorsque l’écran est éteint</string>
+    <string name="feature_wake_api_method_known">Méthode de maintien connue</string>
+    <string name="feature_wake_api_path_meta">%1$s · dernière fois %2$s</string>
+    <string name="feature_wake_api_blocked">Bloqué</string>
+    <string name="feature_wake_api_blocked_not_seen">Bloqué, aucune nouvelle occurrence</string>
+    <string name="feature_wake_api_blocked_automatically">Bloqué automatiquement par Blocker</string>
+    <string name="feature_wake_api_fact_component">Composant</string>
+    <string name="feature_wake_api_fact_caller">Appelant</string>
+    <string name="feature_wake_api_fact_action">Action</string>
+    <string name="feature_wake_api_fact_component_value">%1$s (%2$s)</string>
+    <string name="feature_wake_api_fact_component_of_app">%1$s (%3$s de %2$s)</string>
+    <string name="feature_wake_api_type_activity">activité</string>
+    <string name="feature_wake_api_type_service">service</string>
+    <string name="feature_wake_api_type_receiver">récepteur de diffusion</string>
+    <string name="feature_wake_api_type_provider">fournisseur de contenu</string>
+    <plurals name="feature_wake_api_normal_starts">
+        <item quantity="one">%d lancement normal</item>
+        <item quantity="many">%d lancements normaux</item>
+        <item quantity="other">%d lancements normaux</item>
+    </plurals>
+    <plurals name="feature_wake_api_normal_opened">
+        <item quantity="one">Ouverte %d fois</item>
+        <item quantity="many">Ouverte %d fois</item>
+        <item quantity="other">Ouverte %d fois</item>
+    </plurals>
+    <plurals name="feature_wake_api_normal_notification">
+        <item quantity="one">A affiché une notification %d fois</item>
+        <item quantity="many">A affiché une notification %d fois</item>
+        <item quantity="other">A affiché une notification %d fois</item>
+    </plurals>
+    <plurals name="feature_wake_api_normal_push">
+        <item quantity="one">A reçu un message push %d fois</item>
+        <item quantity="many">A reçu des messages push %d fois</item>
+        <item quantity="other">A reçu des messages push %d fois</item>
+    </plurals>
+    <plurals name="feature_wake_api_normal_granted">
+        <item quantity="one">A utilisé une autorisation que vous avez accordée %d fois</item>
+        <item quantity="many">A utilisé une autorisation que vous avez accordée %d fois</item>
+        <item quantity="other">A utilisé une autorisation que vous avez accordée %d fois</item>
+    </plurals>
+    <string name="feature_wake_api_allow_background">Autoriser l’utilisation en arrière-plan</string>
+    <string name="feature_wake_api_block_all">Tout bloquer</string>
+    <string name="feature_wake_api_view_components">Voir les composants</string>
+    <string name="feature_wake_api_restore_all">Rétablir tous les changements</string>
+    <string name="feature_wake_api_allow_path">Autoriser %s</string>
+    <string name="feature_wake_api_sheet_title">Bloquer les méthodes de maintien de %s</string>
+    <string name="feature_wake_api_sheet_background">Désactiver aussi « Autoriser l’utilisation en arrière-plan »</string>
+    <string name="feature_wake_api_cancel">Annuler</string>
+    <string name="feature_wake_api_block">Bloquer</string>
+    <plurals name="feature_wake_api_blocked_count">
+        <item quantity="one">%d élément bloqué</item>
+        <item quantity="many">%d éléments bloqués</item>
+        <item quantity="other">%d éléments bloqués</item>
+    </plurals>
+    <plurals name="feature_wake_api_not_blocked_count">
+        <item quantity="one">%d élément n’a pas pu être bloqué</item>
+        <item quantity="many">%d éléments n’ont pas pu être bloqués</item>
+        <item quantity="other">%d éléments n’ont pas pu être bloqués</item>
+    </plurals>
+    <string name="feature_wake_api_restored">Tous les changements de %s ont été rétablis</string>
+    <string name="feature_wake_api_undo">Annuler</string>
+    <string name="feature_wake_api_undo_failed">Certaines modifications n’ont pas pu être annulées</string>
+    <string name="feature_wake_api_sender_unsupported">Ce système ne permet pas de bloquer par expéditeur</string>
+    <string name="feature_wake_api_background_not_changeable">Android ne permet pas de modifier l’utilisation en arrière-plan de cette application</string>
+</resources>

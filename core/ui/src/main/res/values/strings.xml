@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright 2025 Blocker
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="core_ui_application_with_count">App (%1$d)</string>
+    <string name="core_ui_component_with_count">Component (%1$d)</string>
+    <string name="core_ui_online_rule_with_count">Online rule (%1$d)</string>
+    <string name="core_ui_clear_cache">Clear cache</string>
+    <string name="core_ui_clear_data">Clear data</string>
+    <string name="core_ui_force_stop">Force stop</string>
+    <string name="core_ui_uninstall">Uninstall</string>
+    <string name="core_ui_enable">Enable</string>
+    <string name="core_ui_disable">Disable</string>
+    <string name="core_ui_running">Running</string>
+    <string name="core_ui_disabled">Disabled</string>
+    <string name="core_ui_version_code_template" translatable="false">%1$s (%2$s)</string>
+    <string name="core_ui_service_status_template" tools:ignore="PluralsCandidate">Service: %1$d running, %2$d blocked, %3$d in total.</string>
+    <string name="core_ui_rule_icon_description">Rule icon</string>
+    <string name="core_ui_copy_name">Copy name</string>
+    <string name="core_ui_copy_full_name">Copy full name</string>
+    <string name="core_ui_launch_activity">Launch activity</string>
+    <string name="core_ui_stop_service">Stop service</string>
+    <string name="core_ui_no_components">No components</string>
+    <string name="core_ui_matched" tools:ignore="PluralsCandidate">%1$d matched, %2$d blocked, %3$d enabled.</string>
+    <string name="core_ui_description">Description</string>
+    <string name="core_ui_applicable_application">Applicable app</string>
+    <string name="core_ui_loading">Loading</string>
+    <string name="core_ui_error">Error</string>
+    <string name="core_ui_no_applicable_app">No applicable app</string>
+    <string name="core_ui_app_info">App info</string>
+    <string name="core_ui_activity_with_count">Activity (%1$d)</string>
+    <string name="core_ui_service_with_count">Service (%1$d)</string>
+    <string name="core_ui_receiver_with_count">Receiver (%1$d)</string>
+    <string name="core_ui_provider_with_count">Provider (%1$d)</string>
+    <string name="core_ui_more_menu">More menu</string>
+    <string name="core_ui_search_icon">Search</string>
+    <string name="core_ui_block_all_components">Block all components</string>
+    <string name="core_ui_enable_all_components">Enable all components</string>
+    <string name="core_ui_open_app_detail">Open app detail</string>
+    <string name="core_ui_open_rule_detail">Open rule detail</string>
+    <string name="core_ui_sort_options">Sort options</string>
+    <string name="core_ui_collapse_list">Collapse list</string>
+    <string name="core_ui_expand_list">Expand more</string>
+    <string name="core_ui_close">Close</string>
+    <string name="core_ui_block_selected">Block selected</string>
+    <string name="core_ui_select_all">Select all</string>
+    <string name="core_ui_enable_selected">Enable selected</string>
+    <string name="core_ui_not_found_icon">Not found icon</string>
+    <plurals name="core_ui_block_all">
+        <item quantity="one">This operation will disable %1$d component, do you want to continue?</item>
+        <item quantity="other">This operation will disable %1$d components, do you want to continue?</item>
+    </plurals>
+    <plurals name="core_ui_enable_all">
+        <item quantity="one">This operation will enable %1$d component, do you want to continue?</item>
+        <item quantity="other">This operation will enable %1$d components, do you want to continue?</item>
+    </plurals>
+    <plurals name="core_ui_selected_app_count">
+        <item quantity="one">%1$d app selected</item>
+        <item quantity="other">%1$d apps selected</item>
+    </plurals>
+    <string name="core_ui_disabling_component_hint">Disabling components, please wait… (%1$d/%2$d)</string>
+    <string name="core_ui_enabling_component_hint">Enabling components, please wait… (%1$d/%2$d)</string>
+    <string name="core_ui_disabling_components">Disabling components, please wait…</string>
+    <string name="core_ui_enabling_components">Enabling components, please wait…</string>
+    <string name="core_ui_operation_completed">Operation completed</string>
+    <plurals name="core_ui_operation_completed_with_failures">
+        <item quantity="one">Operation completed. %1$d component could not be changed.</item>
+        <item quantity="other">Operation completed. %1$d components could not be changed.</item>
+    </plurals>
+    <string name="core_ui_sdk" translatable="false">SDK</string>
+    <string name="core_ui_do_you_want_to_uninstall_this_app">Do you want to uninstall this app?</string>
+    <string name="core_ui_found">Found</string>
+    <string name="core_ui_not_found">Not found</string>
+    <string name="core_ui_profile_personal">Personal</string>
+    <string name="core_ui_profile_work">Work</string>
+    <string name="core_ui_profile_user">User %1$d</string>
+    <string name="core_ui_profile_not_running">Not running</string>
+    <string name="core_ui_uninstall_for_profile_confirm">Do you want to uninstall this app from %1$s? It remains installed for other users and profiles that have it, and is removed from the device only when no user has it installed.</string>
+    <string name="core_ui_enable_app_failed">Could not enable %1$s</string>
+    <string name="core_ui_disable_app_failed">Could not disable %1$s</string>
+    <string name="core_ui_force_stop_app_failed">Could not force stop %1$s</string>
+    <string name="core_ui_clear_cache_failed">Could not clear the cache of %1$s</string>
+    <string name="core_ui_clear_data_failed">Could not clear the data of %1$s</string>
+    <string name="core_ui_uninstall_app_failed">Could not uninstall %1$s</string>
+    <string name="core_ui_launch_failed">Could not launch %1$s</string>
+    <string name="core_ui_stop_failed">Could not stop %1$s</string>
+    <string name="core_ui_reason_no_access">Grant Blocker root or Shizuku access and try again.</string>
+    <string name="core_ui_unknown">Unknown</string>
+    <string name="core_ui_grant_access">Grant access</string>
+    <string name="core_ui_block_component_failed">Could not block %1$s</string>
+    <string name="core_ui_enable_component_failed">Could not enable %1$s</string>
+    <string name="core_ui_grant_failed">Blocker still does not have root or Shizuku access.</string>
+    <string name="core_ui_do_you_want_to_clear_data_of_this_app">Do you want to clear data of this app?</string>
+    <string name="core_ui_component_partly_changed">The change to %1$s was only partly applied.</string>
+    <plurals name="core_ui_batch_partly_changed">
+        <item quantity="one">Operation completed. %1$d component was only partly changed.</item>
+        <item quantity="other">Operation completed. %1$d components were only partly changed.</item>
+    </plurals>
+    <plurals name="core_ui_batch_partly_changed_with_failures">
+        <item quantity="one">Operation completed. %1$d component was only partly changed, and %2$d could not be changed.</item>
+        <item quantity="other">Operation completed. %1$d components were only partly changed, and %2$d could not be changed.</item>
+    </plurals>
+    <string name="core_ui_reason_shizuku_shell">Shizuku is running with ADB permissions. Start Shizuku with root and try again.</string>
+    <string name="core_ui_firewall_self_block_refused">Blocker cannot block its own components through IFW, because IFW rules apply to all users, including the Blocker you are using.</string>
+</resources>

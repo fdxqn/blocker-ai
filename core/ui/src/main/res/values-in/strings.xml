@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="core_ui_application_with_count">Apl (%1$d)</string>
+    <string name="core_ui_component_with_count">Komponen (%1$d)</string>
+    <string name="core_ui_online_rule_with_count">Aturan daring (%1$d)</string>
+    <string name="core_ui_clear_cache">Bersihkan tembolok</string>
+    <string name="core_ui_clear_data">Bersihkan data</string>
+    <string name="core_ui_uninstall">Hapus</string>
+    <string name="core_ui_enable">Aktifkan</string>
+    <string name="core_ui_disable">Nonaktifkan</string>
+    <string name="core_ui_force_stop">Stop paksa</string>
+    <string name="core_ui_service_with_count">Layanan (%1$d)</string>
+    <string name="core_ui_no_components">Tidak ada komponen</string>
+    <string name="core_ui_disabled">Nonaktif</string>
+    <string name="core_ui_service_status_template" tools:ignore="PluralsCandidate">Layanan: %1$d beroperasi, %2$d diblokir, total %3$d.</string>
+    <string name="core_ui_copy_name">Salin nama</string>
+    <string name="core_ui_copy_full_name">Salin nama lengkap</string>
+    <string name="core_ui_launch_activity">Akses aktivitas</string>
+    <string name="core_ui_stop_service">Stop layanan</string>
+    <string name="core_ui_matched">%1$d cocok, %2$d diblokir, %3$d diaktifkan.</string>
+    <string name="core_ui_description">Keterangan</string>
+    <string name="core_ui_applicable_application">Apl berlaku</string>
+    <string name="core_ui_loading">Memuat</string>
+    <string name="core_ui_error">Galat</string>
+    <string name="core_ui_no_applicable_app">Tidak ada apl berlaku</string>
+    <string name="core_ui_app_info">Info Apl</string>
+    <string name="core_ui_activity_with_count">Aktivitas (%1$d)</string>
+    <string name="core_ui_receiver_with_count">Receiver (%1$d)</string>
+    <string name="core_ui_provider_with_count">Provider (%1$d)</string>
+    <string name="core_ui_running">Beroperasi</string>
+    <string name="core_ui_rule_icon_description">Ikon aturan</string>
+    <string name="core_ui_more_menu">Menu tambahan</string>
+    <string name="core_ui_search_icon">Cari</string>
+    <string name="core_ui_block_all_components">Blokir semua komponen</string>
+    <string name="core_ui_enable_all_components">Aktifkan semua komponen</string>
+    <string name="core_ui_open_app_detail">Lihat detail apl</string>
+    <string name="core_ui_open_rule_detail">Lihat detail aturan</string>
+    <string name="core_ui_sort_options">Opsi sortir</string>
+    <string name="core_ui_collapse_list">Buka daftar</string>
+    <string name="core_ui_expand_list">Buka selanjutnya</string>
+    <string name="core_ui_close">Tutup</string>
+    <string name="core_ui_block_selected">Blokir pilihan</string>
+    <string name="core_ui_select_all">Pilih semua</string>
+    <string name="core_ui_enable_selected">Aktifkan pilihan</string>
+    <string name="core_ui_not_found_icon">Ikon tidak ditemukan</string>
+    <plurals name="core_ui_block_all">
+        <item quantity="other">Operasi ini akan menonaktifkan komponen %1$d, lanjutkan?</item>
+    </plurals>
+    <plurals name="core_ui_enable_all">
+        <item quantity="other">Operasi ini akan mengaktifkan komponen %1$d, lanjutkan?</item>
+    </plurals>
+    <plurals name="core_ui_selected_app_count">
+        <item quantity="other">%1$d apl dipilih</item>
+    </plurals>
+    <string name="core_ui_disabling_component_hint">Menonaktifkan, harap tunggu… (%1$d/%2$d)</string>
+    <string name="core_ui_enabling_component_hint">Mengaktifkan komponen, harap tunggu… (%1$d/%2$d)</string>
+    <string name="core_ui_disabling_components">Menonaktifkan, harap tunggu…</string>
+    <string name="core_ui_enabling_components">Mengaktifkan komponen, harap tunggu…</string>
+    <string name="core_ui_operation_completed">Operasi selesai</string>
+    <plurals name="core_ui_operation_completed_with_failures">
+        <item quantity="other">Operasi selesai. %1$d komponen tidak dapat diubah.</item>
+    </plurals>
+    <string name="core_ui_do_you_want_to_uninstall_this_app">Hapus apl?</string>
+    <string name="core_ui_not_found">Tidak ditemukan</string>
+    <string name="core_ui_found">Ditemukan</string>
+    <string name="core_ui_profile_personal">Pribadi</string>
+    <string name="core_ui_profile_work">Kerja</string>
+    <string name="core_ui_profile_user">Pengguna %1$d</string>
+    <string name="core_ui_profile_not_running">Tidak berjalan</string>
+    <string name="core_ui_uninstall_for_profile_confirm">Apakah Anda ingin mencopot pemasangan aplikasi ini dari %1$s? Aplikasi ini tetap terpasang bagi pengguna dan profil lain yang telah memasangnya dan hanya dihapus dari perangkat apabila tidak lagi terpasang bagi pengguna mana pun.</string>
+    <string name="core_ui_enable_app_failed">Tidak dapat mengaktifkan %1$s</string>
+    <string name="core_ui_disable_app_failed">Tidak dapat menonaktifkan %1$s</string>
+    <string name="core_ui_force_stop_app_failed">Tidak dapat menghentikan paksa %1$s</string>
+    <string name="core_ui_clear_cache_failed">Tidak dapat menghapus cache %1$s</string>
+    <string name="core_ui_clear_data_failed">Tidak dapat menghapus data %1$s</string>
+    <string name="core_ui_uninstall_app_failed">Tidak dapat mencopot pemasangan %1$s</string>
+    <string name="core_ui_launch_failed">Tidak dapat membuka %1$s</string>
+    <string name="core_ui_stop_failed">Tidak dapat menghentikan %1$s</string>
+    <string name="core_ui_reason_no_access">Berikan akses root atau Shizuku ke Blocker, lalu coba lagi.</string>
+    <string name="core_ui_unknown">Tidakk tahu</string>
+    <string name="core_ui_grant_access">Berikan akses</string>
+    <string name="core_ui_block_component_failed">Tidak dapat memblokir %1$s</string>
+    <string name="core_ui_enable_component_failed">Tidak dapat mengaktifkan %1$s</string>
+    <string name="core_ui_grant_failed">Blocker masih belum memiliki akses root atau Shizuku.</string>
+    <string name="core_ui_do_you_want_to_clear_data_of_this_app">Hapus data apl ini?</string>
+    <string name="core_ui_component_partly_changed">Perubahan pada %1$s hanya diterapkan sebagian.</string>
+    <plurals name="core_ui_batch_partly_changed">
+        <item quantity="other">Operasi selesai. Perubahan pada %1$d komponen hanya diterapkan sebagian.</item>
+    </plurals>
+    <plurals name="core_ui_batch_partly_changed_with_failures">
+        <item quantity="other">Operasi selesai. Perubahan pada %1$d komponen hanya diterapkan sebagian, dan %2$d komponen lainnya tidak dapat diubah.</item>
+    </plurals>
+    <string name="core_ui_reason_shizuku_shell">Shizuku berjalan dengan izin ADB. Jalankan Shizuku dengan akses root, lalu coba lagi.</string>
+    <string name="core_ui_firewall_self_block_refused">Blocker tidak dapat memblokir komponennya sendiri melalui IFW karena aturan IFW berlaku untuk semua pengguna, termasuk instans Blocker yang sedang digunakan.</string>
+</resources>

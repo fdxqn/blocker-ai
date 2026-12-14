@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Copyright 2025 Blocker
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~     https://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License.
+  --><resources>
+    <string name="core_rule_processing_progress_indicator">Индикатор прогресса обработки</string>
+    <string name="core_rule_update_rules_notification">Уведомление об обновлении правил</string>
+    <string name="core_rule_backing_up_apps_please_wait">Резервное копирование правил приложения, подождите…</string>
+    <string name="core_rule_backing_up_ifw_please_wait">Резервное копирование правил IFW, подождите…</string>
+    <string name="core_rule_import_ifw_please_wait">Импорт правил IFW, подождите…</string>
+    <string name="core_rule_reset_ifw_please_wait">Сброс IFW, подождите…</string>
+    <string name="core_rule_reset_pm_please_wait">Восстановление компонентов до состояния по умолчанию, подождите…</string>
+    <string name="core_rule_import_mat_rule_please_wait">Импорт правил MAT, подождите…</string>
+    <string name="core_rule_import_app_rules_please_wait">Импорт правил приложения, подождите…</string>
+    <string name="core_rule_cancel">Отмена</string>
+    <string name="core_rule_processing_please_wait">Обработка, подождите…</string>
+    <string name="core_rule_error_msg_folder_not_defined">Папка резервного копирования не указана. Перейдите в настройки, чтоб ее назначить.</string>
+    <string name="core_rule_error_msg_missing_root_permission">Отсутствуют root-права. Предоставьте root-права Blocker.</string>
+    <string name="core_rule_error_msg_unexpected_exception">Неожиданное исключение, сообщите об этом разработчику.</string>
+    <string name="core_rule_error_msg_legacy_pm_records_unreadable">Приложению Blocker не удалось прочитать список компонентов, которые оно отключило до обновления. Ни один компонент не был изменён.</string>
+    <string name="core_rule_task_cancelled">Задача отменена</string>
+    <string name="core_rule_copying_rules_to_internal_storage">Копирование правил во внутреннее хранилище…</string>
+    <plurals name="core_rule_result_changed">
+        <item quantity="one">Готово. Изменён %1$d элемент.</item>
+        <item quantity="few">Готово. Изменено %1$d элемента.</item>
+        <item quantity="many">Готово. Изменено %1$d элементов.</item>
+        <item quantity="other">Готово. Изменено %1$d элемента.</item>
+    </plurals>
+    <plurals name="core_rule_result_skipped">
+        <item quantity="one">\u0020Пропущен %1$d.</item>
+        <item quantity="few">\u0020Пропущено %1$d.</item>
+        <item quantity="many">\u0020Пропущено %1$d.</item>
+        <item quantity="other">\u0020Пропущено %1$d.</item>
+    </plurals>
+    <plurals name="core_rule_result_failed">
+        <item quantity="one">\u0020Не удалось: %1$d.</item>
+        <item quantity="few">\u0020Не удалось: %1$d.</item>
+        <item quantity="many">\u0020Не удалось: %1$d.</item>
+        <item quantity="other">\u0020Не удалось: %1$d.</item>
+    </plurals>
+    <string name="core_rule_result_firewall_unavailable">\u0020Не удалось прочитать правила Intent Firewall, поэтому они не включены.</string>
+    <string name="core_rule_error_msg_folder_unreachable">Нет доступа к папке резервных копий. Выберите её снова в настройках.</string>
+    <string name="core_rule_error_msg_mat_file_unreadable">Не удалось прочитать выбранный файл. Выберите его снова.</string>
+</resources>

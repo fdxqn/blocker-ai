@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ Copyright 2025 Blocker
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~     https://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License.
+  -->
+
+<resources>
+    <string name="core_ui_application_with_count">應用程式（%1$d）</string>
+    <string name="core_ui_component_with_count">元件（%1$d）</string>
+    <string name="core_ui_online_rule_with_count">線上規則（%1$d）</string>
+    <string name="core_ui_clear_cache">清理緩存</string>
+    <string name="core_ui_clear_data">清除數據</string>
+    <string name="core_ui_force_stop">強制停止</string>
+    <string name="core_ui_uninstall">卸載</string>
+    <string name="core_ui_enable">啟用</string>
+    <string name="core_ui_disable">禁用</string>
+    <string name="core_ui_service_status_template">服務: 正在運行%1$d個, 已阻止%2$d個, 共計%3$d個.</string>
+    <string name="core_ui_running">運行中</string>
+    <string name="core_ui_disabled">已禁用</string>
+    <string name="core_ui_rule_icon_description">規則圖標</string>
+    <string name="core_ui_copy_name">複製組件名</string>
+    <string name="core_ui_copy_full_name">複製完整組件名</string>
+    <string name="core_ui_launch_activity">複製包名</string>
+    <string name="core_ui_stop_service">停止服務</string>
+    <string name="core_ui_no_components">無組件</string>
+    <string name="core_ui_close">關閉</string>
+    <string name="core_ui_block_selected">禁用選中</string>
+    <string name="core_ui_select_all">全選</string>
+    <string name="core_ui_enable_selected">啟用選中</string>
+    <string name="core_ui_matched">%1$d 匹配，%2$d 阻擋，%3$d 啟用。</string>
+    <string name="core_ui_description">描述</string>
+    <string name="core_ui_applicable_application">適用應用程序</string>
+    <string name="core_ui_loading">正在加載</string>
+    <string name="core_ui_error">錯誤</string>
+    <string name="core_ui_no_applicable_app">沒有適用的應用</string>
+    <string name="core_ui_app_info">應用信息</string>
+    <string name="core_ui_activity_with_count">活動 (%1$d)</string>
+    <string name="core_ui_service_with_count">服務 (%1$d)</string>
+    <string name="core_ui_receiver_with_count">廣播接收器 (%1$d)</string>
+    <string name="core_ui_provider_with_count">內容提供者 (%1$d)</string>
+    <string name="core_ui_more_menu">更多</string>
+    <string name="core_ui_search_icon">搜索</string>
+    <string name="core_ui_block_all_components">禁用所有組件</string>
+    <string name="core_ui_enable_all_components">啟用所有組件</string>
+    <string name="core_ui_open_app_detail">打開應用詳情</string>
+    <string name="core_ui_open_rule_detail">打開规则詳情</string>
+    <string name="core_ui_sort_options">排序選項</string>
+    <string name="core_ui_collapse_list">折疊列表</string>
+    <string name="core_ui_expand_list">展開列表</string>
+    <string name="core_ui_not_found_icon">未找到圖標</string>
+    <plurals name="core_ui_block_all">
+        <item quantity="other">此操作將禁用%1$d個組件，是否要繼續？</item>
+    </plurals>
+    <plurals name="core_ui_enable_all">
+        <item quantity="other">此操作將启用%1$d個組件，是否要繼續？</item>
+    </plurals>
+    <plurals name="core_ui_selected_app_count">
+        <item quantity="other">%1$d個應用程式已選取</item>
+    </plurals>
+    <string name="core_ui_disabling_component_hint">正在禁用組件，請稍候…（%1$d/%2$d）</string>
+    <string name="core_ui_enabling_component_hint">正在啟用組件，請稍候…（%1$d/%2$d）</string>
+    <string name="core_ui_disabling_components">正在禁用組件，請稍候…</string>
+    <string name="core_ui_enabling_components">正在啟用組件，請稍候…</string>
+    <string name="core_ui_operation_completed">操作已完成</string>
+    <plurals name="core_ui_operation_completed_with_failures">
+        <item quantity="other">操作已完成。無法變更 %1$d 個組件。</item>
+    </plurals>
+    <string name="core_ui_do_you_want_to_uninstall_this_app">您想要卸載此應用嗎？</string>
+    <string name="core_ui_found">已找到</string>
+    <string name="core_ui_not_found">未找到</string>
+    <string name="core_ui_profile_personal">個人</string>
+    <string name="core_ui_profile_work">工作</string>
+    <string name="core_ui_profile_user">使用者 %1$d</string>
+    <string name="core_ui_profile_not_running">未執行</string>
+    <string name="core_ui_uninstall_for_profile_confirm">您是否要從「%1$s」解除安裝此應用程式？已安裝此應用程式的其他使用者和設定檔將保留此應用程式。僅在所有使用者均未安裝此應用程式時，才會從裝置中移除此應用程式。</string>
+    <string name="core_ui_enable_app_failed">無法啟用 %1$s</string>
+    <string name="core_ui_disable_app_failed">無法停用 %1$s</string>
+    <string name="core_ui_force_stop_app_failed">無法強制停止 %1$s</string>
+    <string name="core_ui_clear_cache_failed">無法清除 %1$s 的快取</string>
+    <string name="core_ui_clear_data_failed">無法清除 %1$s 的資料</string>
+    <string name="core_ui_uninstall_app_failed">無法解除安裝 %1$s</string>
+    <string name="core_ui_launch_failed">無法啟動 %1$s</string>
+    <string name="core_ui_stop_failed">無法停止 %1$s</string>
+    <string name="core_ui_reason_no_access">請授予 Blocker Root 或 Shizuku 權限後重試。</string>
+    <string name="core_ui_unknown">未知</string>
+    <string name="core_ui_grant_access">授予權限</string>
+    <string name="core_ui_block_component_failed">無法封鎖 %1$s</string>
+    <string name="core_ui_enable_component_failed">無法啟用 %1$s</string>
+    <string name="core_ui_grant_failed">Blocker 尚未取得 Root 或 Shizuku 權限。</string>
+    <string name="core_ui_do_you_want_to_clear_data_of_this_app">您想要清除此應用的數據嗎？</string>
+    <string name="core_ui_component_partly_changed">對 %1$s 的變更僅部分生效。</string>
+    <plurals name="core_ui_batch_partly_changed">
+        <item quantity="other">操作已完成。%1$d 個元件的變更僅部分生效。</item>
+    </plurals>
+    <plurals name="core_ui_batch_partly_changed_with_failures">
+        <item quantity="other">操作已完成。%1$d 個元件的變更僅部分生效，另有 %2$d 個元件無法變更。</item>
+    </plurals>
+    <string name="core_ui_reason_shizuku_shell">Shizuku 正以 ADB 權限執行。請以 Root 權限啟動 Shizuku，然後重試。</string>
+    <string name="core_ui_firewall_self_block_refused">Blocker 無法透過 IFW 封鎖自身元件，因為 IFW 規則對所有使用者生效，也會影響正在使用的 Blocker。</string>
+</resources>

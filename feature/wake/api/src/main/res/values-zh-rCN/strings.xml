@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_wake_api_title">后台活动</string>
+    <string name="feature_wake_api_app_detail_summary">查看哪些应用会启动它，以及它如何保持运行</string>
+    <plurals name="feature_wake_api_keep_alive_apps">
+        <item quantity="other">%d 个应用存在保活行为</item>
+    </plurals>
+    <plurals name="feature_wake_api_more_need_attention">
+        <item quantity="other">另有 %d 个应用需要留意</item>
+    </plurals>
+    <string name="feature_wake_api_all_managed">所有应用均由系统管理</string>
+    <string name="feature_wake_api_none_found">未发现保活行为</string>
+    <string name="feature_wake_api_section_keep_alive">存在保活行为</string>
+    <string name="feature_wake_api_section_attention">需要留意</string>
+    <plurals name="feature_wake_api_times">
+        <item quantity="other">%d 次</item>
+    </plurals>
+    <plurals name="feature_wake_api_reason_restarted">
+        <item quantity="other">关闭后重新启动 %d 次</item>
+    </plurals>
+    <plurals name="feature_wake_api_reason_started_others">
+        <item quantity="other">唤醒了 %d 个应用</item>
+    </plurals>
+    <plurals name="feature_wake_api_reason_started_by_others">
+        <item quantity="other">被 %1$d 个应用唤醒 %2$s</item>
+    </plurals>
+    <string name="feature_wake_api_reason_screen_off">熄屏后运行 %s</string>
+    <string name="feature_wake_api_reason_boot">开机时启动</string>
+    <plurals name="feature_wake_api_reason_system_broadcast">
+        <item quantity="other">收到系统广播后启动 %d 次</item>
+    </plurals>
+    <plurals name="feature_wake_api_reason_timed">
+        <item quantity="other">定时唤醒 %d 次</item>
+    </plurals>
+    <plurals name="feature_wake_api_reason_background">
+        <item quantity="other">后台启动 %d 次</item>
+    </plurals>
+    <plurals name="feature_wake_api_automatic_blocks">
+        <item quantity="other">已自动阻止 %d 种已知保活方式</item>
+    </plurals>
+    <plurals name="feature_wake_api_other_apps">
+        <item quantity="other">其余 %d 个应用未发现异常</item>
+    </plurals>
+    <string name="feature_wake_api_check_now">立即检测</string>
+    <string name="feature_wake_api_checking">正在检测</string>
+    <string name="feature_wake_api_needs_access">需要 Root 或 Shizuku 权限</string>
+    <string name="feature_wake_api_owner_only">后台活动仅在主用户中可用</string>
+    <string name="feature_wake_api_update_shizuku">请将 Shizuku 更新到 13 或更高版本</string>
+    <string name="feature_wake_api_collecting_title">正在读取后台记录</string>
+    <string name="feature_wake_api_collecting_body">首次结果约在 30 分钟后显示。</string>
+    <string name="feature_wake_api_looks_for">Blocker 会找出</string>
+    <string name="feature_wake_api_looks_for_restart">关闭后重新启动</string>
+    <string name="feature_wake_api_looks_for_each_other">应用之间互相唤醒</string>
+    <string name="feature_wake_api_looks_for_screen_off">熄屏后持续运行</string>
+    <string name="feature_wake_api_status_keep_alive">存在保活行为</string>
+    <string name="feature_wake_api_status_attention">需要留意</string>
+    <string name="feature_wake_api_status_all_blocked">已阻止全部保活方式</string>
+    <plurals name="feature_wake_api_background_starts">
+        <item quantity="other">近 7 天后台启动 %d 次</item>
+    </plurals>
+    <plurals name="feature_wake_api_chain_apps">
+        <item quantity="other">%d 个应用</item>
+    </plurals>
+    <plurals name="feature_wake_api_chain_more">
+        <item quantity="other">另外 %d 个应用</item>
+    </plurals>
+    <plurals name="feature_wake_api_chain_inbound">
+        <item quantity="other">%1$d 个应用唤醒%2$s</item>
+    </plurals>
+    <plurals name="feature_wake_api_chain_outbound">
+        <item quantity="other">%2$s唤醒 %1$d 个应用</item>
+    </plurals>
+    <string name="feature_wake_api_list_pair">%1$s，%2$s</string>
+    <string name="feature_wake_api_view_app">查看%s</string>
+    <string name="feature_wake_api_section_relations">唤醒关系</string>
+    <string name="feature_wake_api_section_methods">保活方式</string>
+    <string name="feature_wake_api_relation_mutual">与%s互相唤醒</string>
+    <string name="feature_wake_api_relation_inbound">被%s唤醒</string>
+    <string name="feature_wake_api_relation_outbound">唤醒%s</string>
+    <string name="feature_wake_api_method_restart">关闭后重新启动</string>
+    <string name="feature_wake_api_method_self_start">自身进程互相拉起</string>
+    <string name="feature_wake_api_method_system_event">收到系统广播后启动</string>
+    <string name="feature_wake_api_method_silent_push">收到静默推送后启动</string>
+    <string name="feature_wake_api_method_timed">定时唤醒</string>
+    <string name="feature_wake_api_method_screen_off">熄屏后持续运行</string>
+    <string name="feature_wake_api_method_known">已知保活方式</string>
+    <string name="feature_wake_api_path_meta">%1$s · 最近一次在 %2$s</string>
+    <string name="feature_wake_api_blocked">已阻止</string>
+    <string name="feature_wake_api_blocked_not_seen">已阻止，此后未再发生</string>
+    <string name="feature_wake_api_blocked_automatically">Blocker 已自动阻止</string>
+    <string name="feature_wake_api_fact_component">组件</string>
+    <string name="feature_wake_api_fact_caller">调用方</string>
+    <string name="feature_wake_api_fact_action">动作</string>
+    <string name="feature_wake_api_fact_method">限制方式</string>
+    <string name="feature_wake_api_fact_method_background">关闭“允许后台活动”</string>
+    <string name="feature_wake_api_fact_component_value">%1$s（%2$s）</string>
+    <string name="feature_wake_api_fact_component_of_app">%1$s（%2$s的%3$s）</string>
+    <string name="feature_wake_api_type_activity">活动</string>
+    <string name="feature_wake_api_type_service">服务</string>
+    <string name="feature_wake_api_type_receiver">广播接收器</string>
+    <string name="feature_wake_api_type_provider">内容提供者</string>
+    <plurals name="feature_wake_api_normal_starts">
+        <item quantity="other">正常启动 %d 次</item>
+    </plurals>
+    <plurals name="feature_wake_api_normal_opened">
+        <item quantity="other">打开应用 %d 次</item>
+    </plurals>
+    <plurals name="feature_wake_api_normal_notification">
+        <item quantity="other">显示通知 %d 次</item>
+    </plurals>
+    <plurals name="feature_wake_api_normal_push">
+        <item quantity="other">推送消息 %d 次</item>
+    </plurals>
+    <plurals name="feature_wake_api_normal_granted">
+        <item quantity="other">使用您授予的权限 %d 次</item>
+    </plurals>
+    <string name="feature_wake_api_allow_background">允许后台活动</string>
+    <string name="feature_wake_api_block_all">全部阻止</string>
+    <string name="feature_wake_api_view_components">查看组件</string>
+    <string name="feature_wake_api_restore_all">恢复全部更改</string>
+    <string name="feature_wake_api_allow_path">允许%s</string>
+    <string name="feature_wake_api_sheet_title">阻止%s的保活方式</string>
+    <string name="feature_wake_api_sheet_background">同时关闭“允许后台活动”</string>
+    <string name="feature_wake_api_cancel">取消</string>
+    <string name="feature_wake_api_block">阻止</string>
+    <plurals name="feature_wake_api_blocked_count">
+        <item quantity="other">已阻止 %d 项</item>
+    </plurals>
+    <plurals name="feature_wake_api_not_blocked_count">
+        <item quantity="other">%d 项无法阻止</item>
+    </plurals>
+    <string name="feature_wake_api_restored">已恢复%s的全部更改</string>
+    <string name="feature_wake_api_undo">撤销</string>
+    <string name="feature_wake_api_undo_failed">部分更改未能撤销</string>
+    <string name="feature_wake_api_sender_unsupported">此系统不支持按来源阻止</string>
+    <string name="feature_wake_api_background_not_changeable">系统不允许更改此应用的后台活动</string>
+    <plurals name="feature_wake_api_potential_entries">
+        <item quantity="other">%d 个潜在自启入口</item>
+    </plurals>
+    <string name="feature_wake_api_re_enabled_by_app">已重新启用</string>
+    <string name="feature_wake_api_potential_boot">开机自启动</string>
+    <string name="feature_wake_api_potential_push">推送唤醒入口</string>
+    <string name="feature_wake_api_potential_job">后台定时任务</string>
+    <string name="feature_wake_api_potential_sync">账户同步服务</string>
+    <string name="feature_wake_api_potential_system_broadcast">系统广播入口</string>
+    <string name="feature_wake_api_deep_restriction">深度后台限制</string>
+    <string name="feature_wake_api_deep_restriction_desc">限制待机分组、后台运行和精确闹钟</string>
+    <string name="feature_wake_api_environment">后台运行豁免</string>
+    <string name="feature_wake_api_battery_allowlist">电池优化白名单</string>
+    <string name="feature_wake_api_accessibility">无障碍服务</string>
+    <string name="feature_wake_api_notification_listener">通知监听</string>
+    <string name="feature_wake_api_device_admin">设备管理应用</string>
+    <string name="feature_wake_api_always_on_vpn">始终开启的 VPN</string>
+    <string name="feature_wake_api_companion_device">配套设备</string>
+    <string name="feature_wake_api_input_method">输入法</string>
+    <string name="feature_wake_api_live_wallpaper">动态壁纸</string>
+    <string name="feature_wake_api_home_widget">桌面小组件</string>
+    <string name="feature_wake_api_account_sync">账户同步</string>
+    <string name="feature_wake_api_sheet_deep_restriction">同时开启深度后台限制</string>
+    <string name="feature_wake_api_sheet_force_stop">阻止后立即强行停止</string>
+    <plurals name="feature_wake_api_section_blocked_apps">
+        <item quantity="other">%d 个已阻止的应用</item>
+    </plurals>
+    <string name="feature_wake_api_force_stop_failed">无法强行停止 %s</string>
+    <string name="feature_wake_api_choice_with_component">%1$s · %2$s</string>
+    <string name="feature_wake_api_search_apps">搜索应用</string>
+    <string name="feature_wake_api_search_keep_alive">保活</string>
+    <string name="feature_wake_api_search_attention">留意</string>
+    <string name="feature_wake_api_search_dormant">休眠</string>
+    <string name="feature_wake_api_search_empty">没有匹配的应用</string>
+    <string name="feature_wake_api_browse_installed_apps">先管理已安装应用</string>
+    <string name="feature_wake_api_browse_installed_apps_description">收集记录期间仍可管理潜在自启和后台限制</string>
+    <string name="feature_wake_api_sheet_observed">已发现的保活方式</string>
+    <string name="feature_wake_api_sheet_dormant">潜在自启入口</string>
+    <string name="feature_wake_api_sheet_system">系统操作</string>
+    <string name="feature_wake_api_sheet_push_warning">禁用后可能导致消息通知延迟或无法收到</string>
+    <string name="feature_wake_api_sheet_force_stop_hint">停止应用直到您重新打开，不计入可撤销项</string>
+    <string name="feature_wake_api_status_observed_blocked">已阻止已发现的保活方式</string>
+    <string name="feature_wake_api_status_dormant_restricted">已限制后台自启</string>
+    <string name="feature_wake_api_environment_manage">打开 Android 应用设置</string>
+    <plurals name="feature_wake_api_dormant_remaining">
+        <item quantity="other">仍有 %d 个潜在自启入口处于启用状态</item>
+    </plurals>
+</resources>

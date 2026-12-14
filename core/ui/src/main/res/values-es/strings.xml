@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright 2025 Blocker
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+--><resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="core_ui_application_with_count">Aplicación (%1$d)</string>
+    <string name="core_ui_component_with_count">Componente (%1$d)</string>
+    <string name="core_ui_online_rule_with_count">Regla en línea (%1$d)</string>
+    <string name="core_ui_clear_cache">Borrar caché</string>
+    <string name="core_ui_clear_data">Borrar datos</string>
+    <string name="core_ui_force_stop">Forzar parada</string>
+    <string name="core_ui_uninstall">Desinstalar</string>
+    <string name="core_ui_enable">Activar</string>
+    <string name="core_ui_disable">Desabilitar</string>
+    <string name="core_ui_running">En ejecución</string>
+    <string name="core_ui_disabled">Desabilitado</string>
+    <string name="core_ui_service_status_template" tools:ignore="PluralsCandidate">Servicios: %1$d iniciados, %2$d bloqueados, %3$d en total.</string>
+    <string name="core_ui_rule_icon_description">Icono de regla</string>
+    <string name="core_ui_copy_name">Copiar nombre</string>
+    <string name="core_ui_copy_full_name">Copiar el nombre del paquete</string>
+    <string name="core_ui_launch_activity">Iniciar actividad</string>
+    <string name="core_ui_stop_service">Detener el servicio</string>
+    <string name="core_ui_no_components">Sin componentes</string>
+    <string name="core_ui_matched">%1$d coinciden, %2$d bloqueados, %3$d habilitados.</string>
+    <string name="core_ui_description">Descripción</string>
+    <string name="core_ui_applicable_application">Aplicación aplicable</string>
+    <string name="core_ui_loading">Cargando</string>
+    <string name="core_ui_error">error</string>
+    <string name="core_ui_no_applicable_app">No hay aplicación aplicable</string>
+    <string name="core_ui_app_info">aplicación</string>
+    <string name="core_ui_activity_with_count">Actividad(%1$d)</string>
+    <string name="core_ui_service_with_count">Servicios(%1$d)</string>
+    <string name="core_ui_receiver_with_count">Receptores(%1$d)</string>
+    <string name="core_ui_provider_with_count">Proveedores(%1$d)</string>
+    <string name="core_ui_more_menu">Más</string>
+    <string name="core_ui_search_icon">Buscar</string>
+    <string name="core_ui_block_all_components">Bloquear todos los componentes</string>
+    <string name="core_ui_enable_all_components">Habilitar todos los componentes</string>
+    <string name="core_ui_open_app_detail">Abrir detalles de la aplicación</string>
+    <string name="core_ui_open_rule_detail">Detalles de la regla abierta</string>
+    <string name="core_ui_sort_options">Opciones de clasificación</string>
+    <string name="core_ui_collapse_list">Contraer lista</string>
+    <string name="core_ui_expand_list">Ampliar la lista</string>
+    <string name="core_ui_close">Cerrar</string>
+    <string name="core_ui_block_selected">Selección de bloqueo</string>
+    <string name="core_ui_select_all">Seleccionar todo</string>
+    <string name="core_ui_enable_selected">Habilitar selección</string>
+    <string name="core_ui_not_found_icon">Icono no encontrado</string>
+    <plurals name="core_ui_block_all">
+        <item quantity="one">Esta operación deshabilitará %1$d componente, ¿quieres continuar?</item>
+        <item quantity="many">Esta operación deshabilitará %1$d componentes, ¿quieres continuar?</item>
+        <item quantity="other">Esta operación deshabilitará %1$d componentes, ¿quieres continuar?</item>
+    </plurals>
+    <plurals name="core_ui_enable_all">
+        <item quantity="one">Esta operación habilitará %1$d componente, ¿quieres continuar?</item>
+        <item quantity="many">Esta operación habilitará %1$d componentes, ¿quieres continuar?</item>
+        <item quantity="other">Esta operación habilitará %1$d componentes, ¿quieres continuar?</item>
+    </plurals>
+    <plurals name="core_ui_selected_app_count">
+        <item quantity="one">%1$d aplicación seleccionada</item>
+        <item quantity="many">%1$d aplicaciones seleccionadas</item>
+        <item quantity="other">%1$d aplicaciones seleccionadas</item>
+    </plurals>
+    <string name="core_ui_disabling_component_hint">Desactivando componentes, por favor espere… (%1$d/%2$d)</string>
+    <string name="core_ui_enabling_component_hint">Habilitando componentes, por favor espere… (%1$d/%2$d)</string>
+    <string name="core_ui_disabling_components">Desactivando componentes, por favor espere…</string>
+    <string name="core_ui_enabling_components">Habilitando componentes, por favor espere…</string>
+    <string name="core_ui_operation_completed">Operación completada</string>
+    <plurals name="core_ui_operation_completed_with_failures">
+        <item quantity="one">Operación completada. No se pudo cambiar %1$d componente.</item>
+        <item quantity="many">Operación completada. No se pudieron cambiar %1$d componentes.</item>
+        <item quantity="other">Operación completada. No se pudieron cambiar %1$d componentes.</item>
+    </plurals>
+    <string name="core_ui_do_you_want_to_uninstall_this_app">¿Quieres desinstalar esta aplicación?</string>
+    <string name="core_ui_found">Encontrado</string>
+    <string name="core_ui_not_found">No encontrado</string>
+    <string name="core_ui_profile_personal">Personal</string>
+    <string name="core_ui_profile_work">Trabajo</string>
+    <string name="core_ui_profile_user">Usuario %1$d</string>
+    <string name="core_ui_profile_not_running">Detenido</string>
+    <string name="core_ui_uninstall_for_profile_confirm">¿Desea desinstalar esta aplicación de %1$s? La aplicación seguirá instalada para los demás usuarios y perfiles que la tengan instalada y solo se eliminará del dispositivo cuando ningún usuario la tenga instalada.</string>
+    <string name="core_ui_enable_app_failed">No se pudo habilitar %1$s</string>
+    <string name="core_ui_disable_app_failed">No se pudo deshabilitar %1$s</string>
+    <string name="core_ui_force_stop_app_failed">No se pudo forzar la detención de %1$s</string>
+    <string name="core_ui_clear_cache_failed">No se pudo borrar la caché de %1$s</string>
+    <string name="core_ui_clear_data_failed">No se pudieron borrar los datos de %1$s</string>
+    <string name="core_ui_uninstall_app_failed">No se pudo desinstalar %1$s</string>
+    <string name="core_ui_launch_failed">No se pudo abrir %1$s</string>
+    <string name="core_ui_stop_failed">No se pudo detener %1$s</string>
+    <string name="core_ui_reason_no_access">Conceda a Blocker acceso root o de Shizuku y vuelva a intentarlo.</string>
+    <string name="core_ui_unknown">Desconocido</string>
+    <string name="core_ui_grant_access">Conceder acceso</string>
+    <string name="core_ui_block_component_failed">No se pudo bloquear %1$s</string>
+    <string name="core_ui_enable_component_failed">No se pudo activar %1$s</string>
+    <string name="core_ui_grant_failed">Blocker sigue sin acceso root ni Shizuku.</string>
+    <string name="core_ui_do_you_want_to_clear_data_of_this_app">¿Quieres borrar los datos de esta app?</string>
+    <string name="core_ui_component_partly_changed">El cambio en %1$s solo se aplicó parcialmente.</string>
+    <plurals name="core_ui_batch_partly_changed">
+        <item quantity="one">Operación completada. Los cambios solo se aplicaron parcialmente a %1$d componente.</item>
+        <item quantity="many">Operación completada. Los cambios solo se aplicaron parcialmente a %1$d componentes.</item>
+        <item quantity="other">Operación completada. Los cambios solo se aplicaron parcialmente a %1$d componentes.</item>
+    </plurals>
+    <plurals name="core_ui_batch_partly_changed_with_failures">
+        <item quantity="one">Operación completada. Los cambios solo se aplicaron parcialmente a %1$d componente y no se pudieron aplicar a otros %2$d.</item>
+        <item quantity="many">Operación completada. Los cambios solo se aplicaron parcialmente a %1$d componentes y no se pudieron aplicar a otros %2$d.</item>
+        <item quantity="other">Operación completada. Los cambios solo se aplicaron parcialmente a %1$d componentes y no se pudieron aplicar a otros %2$d.</item>
+    </plurals>
+    <string name="core_ui_reason_shizuku_shell">Shizuku se está ejecutando con permisos de ADB. Inicie Shizuku con acceso root y vuelva a intentarlo.</string>
+    <string name="core_ui_firewall_self_block_refused">Blocker no puede bloquear sus propios componentes mediante IFW porque las reglas de IFW se aplican a todos los usuarios, incluida la instancia de Blocker en uso.</string>
+</resources>
